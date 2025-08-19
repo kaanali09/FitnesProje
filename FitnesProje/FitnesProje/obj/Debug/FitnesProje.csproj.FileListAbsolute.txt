@@ -1,0 +1,75 @@
+C:\Users\alika\source\repos\FitnesProje\FitnesProje\bin\Debug\FitnesProje.exe.config
+C:\Users\alika\source\repos\FitnesProje\FitnesProje\bin\Debug\FitnesProje.exe
+C:\Users\alika\source\repos\FitnesProje\FitnesProje\bin\Debug\FitnesProje.pdb
+C:\Users\alika\source\repos\FitnesProje\FitnesProje\bin\Debug\Bunifu.Licensing.dll
+C:\Users\alika\source\repos\FitnesProje\FitnesProje\bin\Debug\Bunifu.UI.WinForms.dll
+C:\Users\alika\source\repos\FitnesProje\FitnesProje\bin\Debug\Guna.UI2.dll
+C:\Users\alika\source\repos\FitnesProje\FitnesProje\bin\Debug\Newtonsoft.Json.dll
+C:\Users\alika\source\repos\FitnesProje\FitnesProje\bin\Debug\System.CodeDom.dll
+C:\Users\alika\source\repos\FitnesProje\FitnesProje\bin\Debug\Bunifu.UI.WinForms.xml
+C:\Users\alika\source\repos\FitnesProje\FitnesProje\bin\Debug\Newtonsoft.Json.xml
+C:\Users\alika\source\repos\FitnesProje\FitnesProje\bin\Debug\System.CodeDom.xml
+C:\Users\alika\source\repos\FitnesProje\FitnesProje\obj\Debug\FitnesProje.csproj.AssemblyReference.cache
+C:\Users\alika\source\repos\FitnesProje\FitnesProje\obj\Debug\FitnesProje.AnaSayfa.resources
+C:\Users\alika\source\repos\FitnesProje\FitnesProje\obj\Debug\FitnesProje.Login.resources
+C:\Users\alika\source\repos\FitnesProje\FitnesProje\obj\Debug\FitnesProje.Properties.Resources.resources
+C:\Users\alika\source\repos\FitnesProje\FitnesProje\obj\Debug\FitnesProje.csproj.GenerateResource.cache
+C:\Users\alika\source\repos\FitnesProje\FitnesProje\obj\Debug\FitnesProje.csproj.CoreCompileInputs.cache
+C:\Users\alika\source\repos\FitnesProje\FitnesProje\obj\Debug\FitnesPr.E20FDD0F.Up2Date
+C:\Users\alika\source\repos\FitnesProje\FitnesProje\obj\Debug\FitnesProje.exe
+C:\Users\alika\source\repos\FitnesProje\FitnesProje\obj\Debug\FitnesProje.pdb
+C:\Users\alika\source\repos\FitnesProje\FitnesProje\obj\Debug\FitnesProje.UyeEkle.resources
+C:\Users\alika\source\repos\FitnesProje\FitnesProje\obj\Debug\FitnesProje.GuncelleSil.resources
+C:\Users\alika\source\repos\FitnesProje\FitnesProje\obj\Debug\FitnesProje.Odeme.resources
+C:\Users\alika\source\repos\FitnesProje\FitnesProje\obj\Debug\FitnesProje.UyeleriGoruntule.resources
+C:\Users\alika\source\repos\FitnesProje\FitnesProje\obj\Debug\FitnesProje.VerilerForm.resources
+C:\Users\alika\OneDrive\Masaüstü\236029031-Ali Kaan Baş- Fıtnes Proje\FitnesProje\bin\Debug\FitnesProje.exe.config
+C:\Users\alika\OneDrive\Masaüstü\236029031-Ali Kaan Baş- Fıtnes Proje\FitnesProje\bin\Debug\FitnesProje.exe
+C:\Users\alika\OneDrive\Masaüstü\236029031-Ali Kaan Baş- Fıtnes Proje\FitnesProje\bin\Debug\FitnesProje.pdb
+C:\Users\alika\OneDrive\Masaüstü\236029031-Ali Kaan Baş- Fıtnes Proje\FitnesProje\bin\Debug\Bunifu.Licensing.dll
+C:\Users\alika\OneDrive\Masaüstü\236029031-Ali Kaan Baş- Fıtnes Proje\FitnesProje\bin\Debug\Bunifu.UI.WinForms.dll
+C:\Users\alika\OneDrive\Masaüstü\236029031-Ali Kaan Baş- Fıtnes Proje\FitnesProje\bin\Debug\Guna.UI2.dll
+C:\Users\alika\OneDrive\Masaüstü\236029031-Ali Kaan Baş- Fıtnes Proje\FitnesProje\bin\Debug\Newtonsoft.Json.dll
+C:\Users\alika\OneDrive\Masaüstü\236029031-Ali Kaan Baş- Fıtnes Proje\FitnesProje\bin\Debug\System.CodeDom.dll
+C:\Users\alika\OneDrive\Masaüstü\236029031-Ali Kaan Baş- Fıtnes Proje\FitnesProje\bin\Debug\Bunifu.UI.WinForms.xml
+C:\Users\alika\OneDrive\Masaüstü\236029031-Ali Kaan Baş- Fıtnes Proje\FitnesProje\bin\Debug\Newtonsoft.Json.xml
+C:\Users\alika\OneDrive\Masaüstü\236029031-Ali Kaan Baş- Fıtnes Proje\FitnesProje\bin\Debug\System.CodeDom.xml
+C:\Users\alika\OneDrive\Masaüstü\236029031-Ali Kaan Baş- Fıtnes Proje\FitnesProje\obj\Debug\FitnesProje.csproj.AssemblyReference.cache
+C:\Users\alika\OneDrive\Masaüstü\236029031-Ali Kaan Baş- Fıtnes Proje\FitnesProje\obj\Debug\FitnesProje.AnaSayfa.resources
+C:\Users\alika\OneDrive\Masaüstü\236029031-Ali Kaan Baş- Fıtnes Proje\FitnesProje\obj\Debug\FitnesProje.GuncelleSil.resources
+C:\Users\alika\OneDrive\Masaüstü\236029031-Ali Kaan Baş- Fıtnes Proje\FitnesProje\obj\Debug\FitnesProje.Login.resources
+C:\Users\alika\OneDrive\Masaüstü\236029031-Ali Kaan Baş- Fıtnes Proje\FitnesProje\obj\Debug\FitnesProje.Odeme.resources
+C:\Users\alika\OneDrive\Masaüstü\236029031-Ali Kaan Baş- Fıtnes Proje\FitnesProje\obj\Debug\FitnesProje.Properties.Resources.resources
+C:\Users\alika\OneDrive\Masaüstü\236029031-Ali Kaan Baş- Fıtnes Proje\FitnesProje\obj\Debug\FitnesProje.UyeEkle.resources
+C:\Users\alika\OneDrive\Masaüstü\236029031-Ali Kaan Baş- Fıtnes Proje\FitnesProje\obj\Debug\FitnesProje.UyeleriGoruntule.resources
+C:\Users\alika\OneDrive\Masaüstü\236029031-Ali Kaan Baş- Fıtnes Proje\FitnesProje\obj\Debug\FitnesProje.VerilerForm.resources
+C:\Users\alika\OneDrive\Masaüstü\236029031-Ali Kaan Baş- Fıtnes Proje\FitnesProje\obj\Debug\FitnesProje.csproj.GenerateResource.cache
+C:\Users\alika\OneDrive\Masaüstü\236029031-Ali Kaan Baş- Fıtnes Proje\FitnesProje\obj\Debug\FitnesProje.csproj.CoreCompileInputs.cache
+C:\Users\alika\OneDrive\Masaüstü\236029031-Ali Kaan Baş- Fıtnes Proje\FitnesProje\obj\Debug\FitnesPr.E20FDD0F.Up2Date
+C:\Users\alika\OneDrive\Masaüstü\236029031-Ali Kaan Baş- Fıtnes Proje\FitnesProje\obj\Debug\FitnesProje.exe
+C:\Users\alika\OneDrive\Masaüstü\236029031-Ali Kaan Baş- Fıtnes Proje\FitnesProje\obj\Debug\FitnesProje.pdb
+C:\Users\alika\OneDrive\Masaüstü\FitnesProje\FitnesProje\bin\Debug\FitnesProje.exe.config
+C:\Users\alika\OneDrive\Masaüstü\FitnesProje\FitnesProje\bin\Debug\FitnesProje.exe
+C:\Users\alika\OneDrive\Masaüstü\FitnesProje\FitnesProje\bin\Debug\FitnesProje.pdb
+C:\Users\alika\OneDrive\Masaüstü\FitnesProje\FitnesProje\bin\Debug\Bunifu.Licensing.dll
+C:\Users\alika\OneDrive\Masaüstü\FitnesProje\FitnesProje\bin\Debug\Bunifu.UI.WinForms.dll
+C:\Users\alika\OneDrive\Masaüstü\FitnesProje\FitnesProje\bin\Debug\Guna.UI2.dll
+C:\Users\alika\OneDrive\Masaüstü\FitnesProje\FitnesProje\bin\Debug\Newtonsoft.Json.dll
+C:\Users\alika\OneDrive\Masaüstü\FitnesProje\FitnesProje\bin\Debug\System.CodeDom.dll
+C:\Users\alika\OneDrive\Masaüstü\FitnesProje\FitnesProje\bin\Debug\Bunifu.UI.WinForms.xml
+C:\Users\alika\OneDrive\Masaüstü\FitnesProje\FitnesProje\bin\Debug\Newtonsoft.Json.xml
+C:\Users\alika\OneDrive\Masaüstü\FitnesProje\FitnesProje\bin\Debug\System.CodeDom.xml
+C:\Users\alika\OneDrive\Masaüstü\FitnesProje\FitnesProje\obj\Debug\FitnesProje.csproj.AssemblyReference.cache
+C:\Users\alika\OneDrive\Masaüstü\FitnesProje\FitnesProje\obj\Debug\FitnesProje.AnaSayfa.resources
+C:\Users\alika\OneDrive\Masaüstü\FitnesProje\FitnesProje\obj\Debug\FitnesProje.GuncelleSil.resources
+C:\Users\alika\OneDrive\Masaüstü\FitnesProje\FitnesProje\obj\Debug\FitnesProje.Login.resources
+C:\Users\alika\OneDrive\Masaüstü\FitnesProje\FitnesProje\obj\Debug\FitnesProje.Odeme.resources
+C:\Users\alika\OneDrive\Masaüstü\FitnesProje\FitnesProje\obj\Debug\FitnesProje.Properties.Resources.resources
+C:\Users\alika\OneDrive\Masaüstü\FitnesProje\FitnesProje\obj\Debug\FitnesProje.UyeEkle.resources
+C:\Users\alika\OneDrive\Masaüstü\FitnesProje\FitnesProje\obj\Debug\FitnesProje.UyeleriGoruntule.resources
+C:\Users\alika\OneDrive\Masaüstü\FitnesProje\FitnesProje\obj\Debug\FitnesProje.VerilerForm.resources
+C:\Users\alika\OneDrive\Masaüstü\FitnesProje\FitnesProje\obj\Debug\FitnesProje.csproj.GenerateResource.cache
+C:\Users\alika\OneDrive\Masaüstü\FitnesProje\FitnesProje\obj\Debug\FitnesProje.csproj.CoreCompileInputs.cache
+C:\Users\alika\OneDrive\Masaüstü\FitnesProje\FitnesProje\obj\Debug\FitnesPr.E20FDD0F.Up2Date
+C:\Users\alika\OneDrive\Masaüstü\FitnesProje\FitnesProje\obj\Debug\FitnesProje.exe
+C:\Users\alika\OneDrive\Masaüstü\FitnesProje\FitnesProje\obj\Debug\FitnesProje.pdb
